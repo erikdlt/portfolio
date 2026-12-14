@@ -177,25 +177,25 @@ body {
 }
 
 #contact a {
-  position: relative;
-  font-size: 17px;
-  text-decoration: none;
-  padding: 10px 40px;
   display: inline-block;
+  margin-top: 1.5rem;
+  font-size: 17px;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 1em 2.5em;
   cursor: pointer;
-  border-radius: 4px;
-  transition: all 0.2s ease;
-  border: 2px solid #b5c2b7;
+  border-radius: 6em;
+  transition: all 0.2s;
+  border: 2px solid black;
   font-family: inherit;
-  font-weight: 400;
-  color: white;
-  background-color: #3d405b;
-  letter-spacing: 0.03em;
+  font-weight: 500;
+  color: black;
+  background-color: aliceblue;
 }
 
 #contact a:hover {
   opacity: 1;
-  background-color: #4a4e73;
+  background-color: #b5b6c1;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
   transform: translateY(-2px);
 }
@@ -222,8 +222,10 @@ body {
 }
 
 .description3 a:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  opacity: 1;
+  background-color: #b5b6c1;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transform: translateY(-2px);
 }
 
 
@@ -288,7 +290,6 @@ body {
 .description3 p {
   margin: 0;
   text-align: center;
-  border: 3px solid rgba(240, 245, 255, 0.68);
   border-radius: 15px;
   padding: 1.25rem;
   margin: 0 auto;
